@@ -34,28 +34,15 @@ public class Task_1 {
 
 
         for (int i = 0; i < stringOriginal.length(); i++) {
-            System.out.println("Char before check: " + stringOriginal.charAt(i));
-
             if (Character.isDigit(stringOriginal.charAt(i)) || stringOriginal.charAt(i) == '.') {
                 numberTemplate.append(stringOriginal.charAt(i));
-
-                System.out.println("complete CHAR: " + numberTemplate);
-                System.out.println();
             } else {
-                System.out.println("Char if not a number: " + stringOriginal.charAt(i));
-                System.out.println("Number template: " + numberTemplate);
-
-                if (!numberTemplate.isEmpty()) {
-                    countAll();
-                }
+                if (!numberTemplate.isEmpty()) countAll();
                 numberTemplate.delete(0, numberTemplate.length());
-                System.out.println();
             }
 
             if (i == stringOriginal.length() - 1) {
-                if (!numberTemplate.isEmpty()) {
-                    countAll();
-                }
+                if (!numberTemplate.isEmpty()) countAll();
             }
         }
         System.out.println("Sum of numbers in String: " + sum);
@@ -66,6 +53,4 @@ public class Task_1 {
         sum = sum + Double.parseDouble(numberTemplate.toString());
         count += 1;
     }
-
-
 }
