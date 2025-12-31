@@ -1,3 +1,6 @@
+import java.math.BigDecimal;
+import java.math.BigInteger;
+
 /***
  * вот строка:
  *===
@@ -25,8 +28,8 @@ public class Task_1 {
             "s144.0hz60temp70.5volt12amp2.0watt24.5gain0.8loss1ratio0.333score100.0level7exp2500.25gold9999silver50.5br" +
             "onze3map2.0zone11rank1.5mode0flag1delta2checksum0.00001";
 
-    private static double sum = 0.0;
-    private static int count = 0;
+    private static BigDecimal sum = new BigDecimal("0");
+    private static BigInteger count = new BigInteger("0");
     private static StringBuilder numberTemplate = new StringBuilder("");
 
 
@@ -50,7 +53,7 @@ public class Task_1 {
     }
 
     static void countAll() {
-        sum = sum + Double.parseDouble(numberTemplate.toString());
-        count += 1;
+        sum = sum.add(new BigDecimal(numberTemplate.toString()));
+        count = count.add(BigInteger.ONE);
     }
 }
