@@ -10,11 +10,12 @@ public class Calculator {
 
     public static void main(String[] args) {
 
-        System.out.println(sum(getVariables(args)[0], getVariables(args)[1]));
-        System.out.println(sub(getVariables(args)[0], getVariables(args)[1]));
-        System.out.println(mul(getVariables(args)[0], getVariables(args)[1]));
-        System.out.println(div(getVariables(args)[0], getVariables(args)[1]));
-        System.out.println(factorial1(parseInt(args[0])));
+//        System.out.println(sum(getVariables(args)[0], getVariables(args)[1]));
+//        System.out.println(sub(getVariables(args)[0], getVariables(args)[1]));
+//        System.out.println(mul(getVariables(args)[0], getVariables(args)[1]));
+//        System.out.println(div(getVariables(args)[0], getVariables(args)[1]));
+        System.out.println(factorial1(20));
+        System.out.println(factorial2(20));
     }
 
     public static int[] getVariables(String[] args) {
@@ -66,7 +67,7 @@ public class Calculator {
     }
 
     public static long factorial2(int x) {
-        int result = 1;
+        long result = 1;
         if (x < 0) {
             throw new ArithmeticException("Factorial of negative number is undefined");
         }
